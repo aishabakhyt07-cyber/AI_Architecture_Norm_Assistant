@@ -1,0 +1,46 @@
+[
+  {
+    "id": "KZ-SN-1.03-00-2022",
+    "title_kk": "Құрылыс өндірісі. Кәсіпорындарды, ғимараттарды және құрылыстарды салуды ұйымдастыру",
+    "title_ru": "Строительное производство. Организация строительства предприятий, зданий и сооружений",
+    "code": "ҚР ҚН 1.03-00-2022",
+    "category": "construction_process",
+    "official_url": "https://www.gov.kz/api/v1/public/assets/2023/10/3/6c8b18bfc968c12c8e2d58388c1f5b0d_original.2644061.pdf",
+    "source_type": "gov.kz official PDF",
+    "status": "PDF source identified; current legal status must be checked against the latest annual catalogue",
+    "effective_date": "2022-06-21"
+  },
+  {
+    "id": "KZ-SN-1.02-01-2023",
+    "title_kk": "Типтік жобалау",
+    "title_ru": "Типовое проектирование",
+    "code": "ҚР ҚН 1.02-01-2023",
+    "category": "design",
+    "official_url": "https://new-shop.ksm.kz/media/egfntd/ntdgo/1_02_01_2023.pdf",
+    "source_type": "KSM unified fund PDF",
+    "status": "PDF source identified; current legal status must be checked against the latest annual catalogue",
+    "effective_date": "2023-11-06"
+  },
+  {
+    "id": "KZ-SN-1.02-02-2023",
+    "title_kk": "Құрылысқа арналған инженерлік іздеулер. Сейсмикалық шағын аймақтандыру. Жалпы ережелер",
+    "title_ru": "Инженерные изыскания для строительства. Сейсмическое микрорайонирование. Общие положения",
+    "code": "ҚР ҚН 1.02-02-2023",
+    "category": "seismic",
+    "official_url": "https://new-shop.ksm.kz/media/egfntd/ntdgo/1_02_02_2023.pdf",
+    "source_type": "KSM unified fund PDF",
+    "status": "PDF source identified; current legal status must be checked against the latest annual catalogue",
+    "effective_date": "2023-11-06"
+  },
+  {
+    "id": "KZ-SN-3.02-27-2023",
+    "title_kk": "Өндірістік ғимараттар",
+    "title_ru": "Производственные здания",
+    "code": "ҚР ҚН 3.02-27-2023",
+    "category": "buildings",
+    "official_url": "https://new-shop.ksm.kz/media/egfntd/ntdgo/3_02_27_2023.pdf",
+    "source_type": "KSM unified fund PDF",
+    "status": "PDF source identified; current legal status must be checked against the latest annual catalogue",
+    "effective_date": "2023-11-06"
+  }
+]
