@@ -47,6 +47,24 @@ st.markdown("""
 .stTextInput input, .stTextArea textarea { border-radius:10px; }
 [data-testid="stChatMessage"] { background:white; border:1px solid var(--line); border-radius:14px; }
 footer { visibility:hidden; }
+[data-testid="stSidebar"] [data-testid="stRadio"] {
+    background: transparent !important;
+    border: none !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stRadio"] div[role="radiogroup"] {
+    background: transparent !important;
+    gap: 12px !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stRadio"] label {
+    background: transparent !important;
+    color: #edf3f7 !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stRadio"] label p {
+    color: #edf3f7 !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
