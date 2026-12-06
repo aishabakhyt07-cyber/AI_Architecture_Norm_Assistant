@@ -1,10 +1,13 @@
-import os, sqlite3, html
+import os, sqlite3, html, uuid
 from datetime import datetime
 import streamlit as st
 from rag import ask, ingest_pdf, list_documents, get_history, save_message, create_chat, delete_chat, rename_chat, get_chat_messages
 
 st.set_page_config(page_title="AI Architecture Norm Assistant", page_icon="🏛️", layout="wide", initial_sidebar_state="expanded")
-DB_PATH = os.getenv("DATABASE_PATH", "database.sqlite3")
+if "user_db_id" not in st.session_state:
+    st.session_state.user_db_id = uuid.uuid4().hex
+
+DB_PATH = f"database_{st.session_state.user_db_id}.sqlite3"
 # Index the supplied sample PDF on first launch (keyword mode works without an API key).
 if not list_documents(DB_PATH):
     sample_dir = "data"
